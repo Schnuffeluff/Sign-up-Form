@@ -3,9 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sign-up</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <div id="picture">
+        <img src="odin-lined.png">
+    </div>
+    <h1 class="Advertisement">Do you want to have a big... beard?</h1>
     
+    <div class="form">
+        <h1>Sign up and become a gigachad</h1>
+
+        <form action="">
+            <p>
+            <label for="num1">First Name</label>
+            <input type="text" id="num1" required="true" placeholder="Chad" >
+            
+            <label for="num2">Last Name</label>
+            <input type="text" id="num2" required="true" placeholder="Alpha">
+            </p>
+            <p>
+            <label for="num3">Email</label>
+            <input type="email" id="num3" required="true" placeholder="gigachad@alphasigma.com">
+            
+            <label for="num4">Phone Number</label>
+            <input type="tel" id="num4" required="true" placeholder="+1 234 567 8900" pattern="^\+?[0-9\s\-]{7,15}$">
+            </p>
+            <p>
+            <label for="num5">Password</label>
+            <input type="password" id="num5" required="true" placeholder="At least 8 characters" minlength="8">
+            
+            <label for="num6">Confirm Password</label>
+            <input type="password" id="num6" required="true" minlength="8" placeholder="Re-enter your password">
+            </p>
+
+            <button type="submit">Sign Up</button>
+        </form>
+
+        <p>Already on your way to become a gigachad? <a href="https://www.theodinproject.com/users/sign_in">Log in</a></p>
+    </div>
 </body>
 </html>
